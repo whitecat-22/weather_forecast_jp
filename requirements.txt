@@ -1,0 +1,11 @@
+numpy
+xarray
+cfgrib
+matplotlib
+cartopy
+requests
+pillow
+pyproj
+pandas
+scipy
+pytz
